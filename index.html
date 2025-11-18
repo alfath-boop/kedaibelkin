@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kedai Belkin</title>
+    <!-- Bootstrap CSS -->
+    <link
+      rel="stylesheet"
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css"
+      integrity="sha384-Gn5384xqQ1aoWXA+058RXPxPg6fy4IWvTNh0E263XmFcJlSAwiGgFAW/dAiS6JXm"
+      crossorigin="anonymous"
+    />
+
+    <!-- font awesome -->
+    <link
+      rel="stylesheet"
+      href="https://pro.fontawesome.com/releases/v5.10.0/css/all.css"
+      integrity="sha384-AYmEC3Yw5cVb3ZcuHtOA93w35dYTsvhLPVnYs9eStHfGJvOvKxVfELGroGkvsg+p"
+      crossorigin="anonymous"
+    />
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loading-screen">
+        <div class="spinner"></div>
+        <p>Sedang Memuat...</p>
+    </div>
+
+    <nav class="navbar navbar-expand-lg bg-body-tertiary">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+              <img src="logo kedai belkin.png" alt="Logo Kedai Belkin" class="logo-circle">
+              Kedai Belkin
+            </a>
+            <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ml-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" aria-current="page" href="#home">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#deskripsi">Deskripsi</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#produk">Menu</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#about">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#kontak">Kontak</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimoni">Testimoni</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="jumbotron jumbotron-fluid" id="home">
+        <div class="container">
+            <h1 class="display-4">
+                Selamat Datang di Kedai Belkin
+            </h1>
+            <p class="lead">Nikmati cita rasa autentik dalam setiap gigitan</p>
+            <a href="#produk" class="btn btn-lg mt-3">Lihat Menu</a>
+        </div>
+    </div>
+
+    <section id="deskripsi" class="fade-section">
+        <div class="container">
+            <h2 class="mb-4">Tentang Kedai Kami</h2>
+            <p>Di Kedai kami menyediakan aneka seblak, bakso aci, tempura, dan berbagai macam varian Es Teh. Jika kalian ingin tau rasanya bisa langsung datang ke kedai kami. Makanan di kedai kami semuanya halal dan pastinya aman untuk dikonsumsi ya teman-teman.</p>
+        </div>
+    </section>
+    
+    <section id="produk" class="fade-section">
+        <div class="container">
+            <h3><span>Menu</span></h3>
+            <div class="menu-container">
+                <div class="menu-item fade-item">
+                    <img src="seblak.jpg" alt="Seblak">
+                    <h4>Seblak</h4>
+                </div>
+                <div class="menu-item fade-item">
+                    <img src="bakso aci.jpg" alt="Bakso Aci">
+                    <h4>Bakso Aci</h4>
+                </div>
+                <div class="menu-item fade-item">
+                    <img src="Tempura.jpg" alt="Tempura">
+                    <h4>Aneka Macam Tempura</h4>
+                </div>
+                <div class="menu-item fade-item">
+                    <img src="Menu esteh.png" alt="Es Teh">
+                    <h4>Aneka Es Teh</h4>
+                </div>
+            </div>
+        </div>
+    </section>
+
+     <section id="testimoni" class="fade-section">
+        <div class="container">
+            <h3><span>Testimoni</span></h3>
+            <img src="ulasan 1.png">
+            <img src="ulasan 2.png">
+        </div>
+    </section> 
+
+    <section id="about" class="fade-section">
+        <div class="container">
+            <h3><span>About</span></h3>
+            <p>Kedai Belkin dibuat pada tahun 2023. Tujuan dibuatnya kedai ini untuk membuka lapangan kerja di kedepannya. Usaha ini dibuat juga karena sang pemilik kedai juga suka memasak, oleh karena itu sang pemilik usaha membuka sebuah kedai agar semua orang bisa mencoba cita rasa makanan yang dibuatnya. Selain itu juga sang pemilik usaha ingin membuat inovasi baru yaitu ingin membuat inovasi makanan yang beda dari yang lain dan pastinya makanan disini HALAL ya teman-teman.</p>
+        </div>
+    </section> 
+    
+    <section id="kontak" class="fade-section">
+        <div class="container">
+            <h3><span>Kontak</span></h3>
+            <div class="contact-container">
+                <div class="contact-item fade-item">
+                    <img src="maps kedai belkin.png" alt="Lokasi Kedai">
+                    <p>Alamat Kedai Belkin ada</p>
+                    <a href="https://maps.app.goo.gl/3CoTGDFWFcQQLVMz7">
+                        <img src="google maps.png" alt="Google Maps"> Disini yaa
+                    </a>
+                </div>
+                <div class="contact-item fade-item">
+                    <p>Kalian mau tanya-tanya tentang Kedai Belkin? Bisa kunjungi Instagram kami</p>
+                    <a href="https://www.instagram.com/kedai_belkin?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==">
+                        <img src="logo ig.png" alt="Instagram"> Kedai Belkin
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy;Kedai Belkin.</p>
+        </div>
+    </footer>
+
+    <!-- Bootstrap JS -->
+    <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js" integrity="sha384-KJ3o2DKtIkvYIK3UENzmM7KCkRr/rE9/Qpg6aAZGJwFDMVNA/GpGFF93hXpG5KkN" crossorigin="anonymous"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/popper.js/1.12.9/umd/popper.min.js" integrity="sha384-ApNbgh9B+Y1QKtv3Rn7W3mgPxhU9K/ScQsAP7hUibX39j7fakFPskvXusvfa0b4Q" crossorigin="anonymous"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js" integrity="sha384-JZR6Spejh4U02d8jOt6vLEHfe/JQGiRRSQQxSfFWpi1MquVdAyjUar5+76PVCmYl" crossorigin="anonymous"></script>
+    
+    <!-- Custom JS -->
+    <script src="script.js"></script>
+</body>
+</html>
